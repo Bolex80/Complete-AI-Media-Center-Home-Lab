@@ -22,3 +22,15 @@
 | 2026-08-17 | Nextcloud AIO moved to VM 101 (192.168.2.70); backup timers formalized; MeTube verified on LXC 203 |
 | 2026-08-18 | OneDrive ↔ `tank-fast/documents` rclone bisync implemented on LXC 214 |
 | 2026-08-19 | GitHub repo restructured into current + historical tracks; wiki corrected (`ai-agents` = VM 105, model stack, Pangolin/NPMPlus topology) |
+| 2026-08-24 | WD Elements 9.1 TB USB drive added as a removable third backup-copy target |
+| 2026-08-27 | Proxmox Backup Server (LXC 107 on N355) retired — its VMID was later reused for the `pve-ups` LXC |
+| 2026-09-12 | Rack tidy-up project started; `## Hardware Specs` restored to the main README |
+| 2026-09-14 | Switch (Mercusys MS108GS-M2) and power-consumption figures documented |
+| 2026-09-30 | All fleet hosts unified on the Europe/Madrid timezone |
+| 2026-10-05 | Nine utility LXCs (homer, vaultwarden, uptime-kuma, beszel, it-tools, speedtest, theme-park, nebula-sync, dockhand) migrated Bolex → N355; LXC 221 retired |
+| 2026-10–11 | Media acquisition moved off the Windows Server VM onto dedicated LXCs (Gluetun + qBittorrent `.84`, the *arr suite `.85`, Jackett `.87`, FlareSolverr `.88`) |
+| 2026-10-27 | Main server RAM upgrade ordered: 4 × 32 GB (128 GB, board maximum) |
+| 2026-11-05 | **RAM installed and proven: 128 GB at 3200 MT/s** (one defective kit RMA'd); memory re-divided around ZFS ARC; gpu-vm at 32 GiB, ai-agents at 24 GiB |
+| 2026-11-30 | vzdump retention overhauled (`tank-backup` 90 % → 60 %); Dawarich backup split into its own 08:00 job; LXC 231 (atlas) added to backups; 10-inch 9U rack tidy-up ordered |
+| 2026-12-06 | `tank-fast` re-provisioned on its 2 TB NVMe; every VM now boots from zvols on that pool (incl. re-provisioned VM 105) |
+| 2026-12-09 | **Full fleet documentation refresh** — hardware (128 GB), storage/pool layout, host + LXC inventories, agent roster, backup jobs, media pipeline and per-service runbooks corrected against live state |

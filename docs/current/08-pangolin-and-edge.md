@@ -22,7 +22,9 @@ Client → bolex-cloud (Pangolin auth) → Gerbil WireGuard tunnel → Traefik �
 
 - Public UDP port: `51822`
 - Backends terminate inside the LAN at the correct host/VM/LXC
+- Two **Newt** tunnel clients run in the LAN: Bolex LXC 200 (`.8`) and N355 LXC 200 (`.31`)
 - Replaces the older public-facing Nginx Proxy Manager stack
+- The same VPS also serves the family's public web projects (bolex.es, tv.bolex.es, ampaelpinar.com, gastos.bentomo.es, presentations.benthem.es share links)
 
 ## Direct exceptions (NPMPlus on N355)
 
@@ -39,7 +41,7 @@ Everything else routes through Pangolin.
 ## Management
 
 ```bash
-# SSH to bolex-cloud (from Clawdio / ai-agents)
+# SSH to bolex-cloud (from ai-agents)
 ssh alex@79.72.49.182
 
 # Restart Pangolin stack

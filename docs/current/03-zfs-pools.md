@@ -6,16 +6,19 @@ All storage on the Proxmox hosts is managed with ZFS.
 
 | Pool | Devices | Role | Compression | Notes |
 |------|---------|------|-------------|-------|
-| `rpool` | 1 × 1 TB SATA SSD | Proxmox root | on | OS and local VM/LXC metadata |
-| `tank-fast` | 1 × 2 TB M.2 NVMe | Fast VM/LXC disks, DBs | on | Single-disk performance pool |
-| `tank-immich` | 2 × 1 TB M.2 NVMe (mirror) | Immich-managed library | on | Redundant fast storage for photos |
+| `rpool` | 1 × 1 TB NVMe | Proxmox root | on | OS and local VM/LXC metadata |
+| `tank-fast` | 1 × 2 TB NVMe | Fast VM/LXC disks, DBs | on | Single-disk performance pool — every VM boots from zvols here |
+| `tank-immich` | 1 × 1 TB NVMe (Seagate FireCuda 530) | Immich-managed library | on | Single fast NVMe for photos (replaces the former mirror) |
 | `tank-media` | 3 × 12 TB HDD (RAIDZ1) | Media, pictures, documents mirror | on | Bulk storage for movies, TV, music, pictures |
 | `tank-backup` | 3 × 3 TB HDD (RAIDZ1) | Backup target | on | Strict backup-only pool, not shared |
+
+N355 has its own single-disk pools: `rpool` (host OS) and `VM-Apps` (guest data).
 
 ## Datasets of note
 
 | Dataset | Pool | Purpose |
 |---------|------|---------|
+| `tank-fast/vm` | tank-fast | Proxmox zvol storage for all VM disks (gpu-vm, nextcloud, Windows, ai-agents) |
 | `tank-media/multimedia/Music` | tank-media | Music library (MeTube downloads + curated) |
 | `tank-media/Pictures` | tank-media | Immich external library (All-Years, Fotos-Boda, Hugo, Marcos, Sofia) |
 | `tank-media/backup` | tank-media | Secondary app-config and security backups |
@@ -29,11 +32,10 @@ All storage on the Proxmox hosts is managed with ZFS.
 
 | Share | Dataset | Access |
 |-------|---------|--------|
-| `documents` | `tank-fast/documents` | RW |
-| `media` | `tank-media/multimedia` | RW |
-| `backup` | `tank-media/backup` | RW |
-| `immich` | `tank-immich` | RW |
-| `restore` | USB mount | RO |
+| `tank-fast-documents` | `tank-fast` documents | RW (OneDrive-sync source) |
+| `tank-media` | `tank-media` | RW |
+| `tank-immich` | `tank-immich` | RW |
+| `external-backup` | WD Elements USB mount | RW |
 
 `tank-backup` is intentionally **not shared**.
 

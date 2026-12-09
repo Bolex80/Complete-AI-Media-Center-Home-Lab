@@ -58,6 +58,18 @@ This stack is documented in full at [`docs/historical/2025-windows-wsl-era/`](do
 - **2026-08-17**: Nextcloud migrated from a hand-rolled Docker Compose stack to **Nextcloud AIO on VM 101** (`192.168.2.70`); MeTube verified on LXC 203; backup timers formalized.
 - **2026-08-18**: OneDrive ↔ `tank-fast/documents` two-way sync implemented via rclone bisync on LXC 214.
 
+## Phase 4 — Scale-out, memory and a name change (late 2026)
+
+- **2026-08-24**: WD Elements 9.1 TB USB drive added as a removable third copy of pictures, music, documents and app backups.
+- **2026-08-27**: Proxmox Backup Server (LXC 107 on N355) retired — every guest it covered was already copied off-host by the local vzdump → `tank-backup/vm` transfer path. Its VMID was later reused for the `pve-ups` LXC.
+- **2026-09-30**: All fleet hosts unified on the Europe/Madrid timezone (`bolex-cloud` moved off UTC), which fixed a bug where the nightly offsite pull ran 90 minutes before the backups it was collecting.
+- **2026-10-05**: Nine utility LXCs (homer, vaultwarden, uptime-kuma, beszel, it-tools, speedtest, theme-park, nebula-sync, dockhand) migrated Bolex → N355; LXC 221 retired; both nodes' backup vmid lists reconciled.
+- **2026 Q4**: Media acquisition moved off the Windows Server VM onto dedicated LXCs — qBittorrent behind Gluetun (`.84`), the *arr suite (`.85`), Jackett (`.87`) and FlareSolverr (`.88`), with the promotion listener unchanged.
+- **2026-10-27 → 11-05**: Main server RAM upgraded 64 GB → **128 GB** (4 × 32 GB Crucial Pro DDR4-3200, the board's maximum; one defective kit RMA'd and replaced). The new memory went to ZFS and host headroom rather than to guests: ARC capped, gpu-vm at 32 GiB, ai-agents at 24 GiB.
+- **2026-11**: The main agent settled on its current name **Skynet** (HermesIO → Bozo → Skynet). Standing family agents: Ulises (Olga), Superman (Junell), Jarvis (Roberto) and Ignacio (aquilon profile). OpenClaw/Samantha remain standby-only.
+- **2026-11-30**: vzdump retention overhauled (`tank-backup` 90 % → 60 %), Dawarich's backup separated into its own 08:00 job, LXC 231 (atlas) covered, and the 10-inch 9U rack tidy-up basket ordered (assembly pending).
+- **2026-12-06**: `tank-fast` re-provisioned on its 2 TB NVMe after a recovery job; every VM now boots from zvols on that pool, including a re-provisioned VM 105.
+
 ## Current operating model
 
 The 2026 design is built on a few simple rules:

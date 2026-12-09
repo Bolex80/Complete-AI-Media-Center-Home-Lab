@@ -1,46 +1,52 @@
 # ai-agents Host
 
-`ai-agents` is **VM 105** on the Bolex Proxmox host (`192.168.2.5`), reachable at `192.168.2.60`. It runs the Benthem multi-agent stack as native systemd services.
+`ai-agents` is **VM 105** on the Bolex Proxmox host (`192.168.2.5`), reachable at `192.168.2.60`. It runs the Benthem multi-agent stack as native systemd services. *Provisioned 24 GiB, balloon floor 16 GiB (live-verified 2026-12-09).*
 
 ## Core services
 
 | Service | systemd unit | Port | Purpose |
 |---------|--------------|------|---------|
-| Hermes Gateway | `hermes-gateway.service` | Telegram | Main chat interface |
+| Skynet gateway | `hermes-gateway.service` | Telegram | Main chat interface (Telegram + Nesquena WebUI) |
+| Family gateways | `hermes-gateway-{olga,junell,jarvis,aquilon}.service` | Telegram | One standalone gateway per family agent |
+| Main WebUI | `nesquena.service` | `8787` | Hermes WebUI gateway |
+| Family WebUIs | `nesquena-{olga,junell,jarvis,aquilon}.service` | per-profile | One WebUI per family agent |
 | Hermes Bridge API | `hermes-bridge-api.service` | `8644` | Wiki proxy, cross-workspace conclusions |
-| Direct Comm Server | `direct_comm_server.py` | `18080` | Inter-agent HTTP messaging |
+| Direct Comm Server | `comm-server.service` | `18080` | Inter-agent HTTP messaging |
 | Honcho API | `honcho-api.service` | `8000` | Shared memory layer |
 | Honcho Deriver | `honcho-deriver.service` | internal | Background reasoning worker |
 | Wiki Frontend | `wiki-frontend.service` | `3000` | Benthem LLM Wiki |
-| Nesquena WebUI | `nesquena.service` | `8787` | Hermes WebUI gateway |
+
+(15 services total, live-verified.)
 
 ## Agents
 
-| Agent | Honcho workspace | Role | Primary model |
-|-------|------------------|------|---------------|
-| Hermes | `hermes` | Orchestrator / main conversational interface | `deepseek-v4-flash:cloud` |
-| Clawdio | `openclaw` | Executor / right-hand agent | `kimi-k2.7-code:cloud` |
-| Samantha | `openclaw` | Coding / server management (via Clawdio relay) | `glm-5.1:cloud` |
-| Emilio | `openclaw` | Spanish legal/fiscal advisor | `deepseek-v4-flash:cloud` |
-| Junell | `openclaw` | Personal assistant for Junell | `deepseek-v4-flash:cloud` |
+| Agent | Profile | Person | Role |
+|-------|---------|--------|------|
+| **Skynet** | `hermes` (+ `default`) | Alex | Orchestrator / main conversational interface |
+| **Ulises** | `olga` | Olga | Olga's assistant |
+| **Superman** | `junell` | Junell | Junell's assistant |
+| **Jarvis** | `jarvis` | Roberto | Roberto's assistant |
+| **Ignacio** | `aquilon` | Ignacio | Ignacio's assistant |
+
+- **Erin** — on-demand legal sub-agent (kimi-k3), not a standing profile.
+- **OpenClaw / Samantha** — retired from the daily path; `openclaw` remains only as the legacy Honcho workspace.
+- Models rotate; the table of record is the wiki's [model configuration](https://wiki.benthem.es/concepts/model-configuration). Delegation pattern: bulk coding `glm-5.x:cloud`, heavy builds `kimi-k3.1-pro:cloud`, legal `kimi-k3`.
 
 ## Important paths
 
 | Path | Purpose |
 |------|---------|
 | `~/hermes_data/` | Hermes home (`.env`, `config.yaml`, sessions, logs) |
-| `~/hermes_data/skills/` | Installed procedural skills |
+| `~/hermes_data/skills/` | Installed procedural skills (350+) |
 | `~/hermes_data/wiki/` | Benthem LLM Wiki markdown source |
 | `~/hermes_data/credentials/` | API keys and credentials |
 | `~/hermes_data/scripts/` | Cron scripts and utilities |
-| `~/.openclaw/workspace/` | Clawdio workspace |
-| `~/.openclaw/workspace-samantha/` | Samantha workspace |
+| `~/workspace/` | Alex's Personal space (live working folders) |
+| `~/.openclaw/workspace/`, `~/.openclaw/workspace-samantha/` | Legacy Clawdio/Samantha workspaces (standby) |
 
-## Model stack (Hermes)
+## Model stack
 
-1. **Primary:** `deepseek-v4-flash:cloud` (Ollama Cloud)
-2. **Fallback 1:** `kimi-k2.7-code:cloud` (Ollama Cloud)
-3. **Fallback 2:** `gemma4:e4b-128k` (ollama-local on GPU VM `.30`)
+Chat and delegation run on **Ollama Cloud** hosted models, with a local Ollama fallback on the GPU VM (`.30:11434`). The specific model roster rotates frequently — the wiki's [model configuration](https://wiki.benthem.es/concepts/model-configuration) page is the table of record, not this repo.
 
 ## Management
 

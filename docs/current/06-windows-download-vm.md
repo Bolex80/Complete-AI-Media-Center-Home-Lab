@@ -1,23 +1,15 @@
-# Windows Download VM
+# Windows Server VM
 
-The Windows Server 2025 VM (`192.168.2.25`) is dedicated to media acquisition. It runs qBittorrent behind a VPN and the *arr stack for organizing and monitoring downloads.
+The Windows Server 2025 VM (`192.168.2.25`, VM 102 on Bolex, 16 GiB) used to be the lab's media-acquisition box — qBittorrent, the *arr stack and a VPN all lived here. In late 2026 that workload **moved to dedicated LXCs on Bolex**:
 
-## Services
+| Moved workload | New home |
+|----------------|----------|
+| qBittorrent + VPN | LXC 219 `gluetun` (`.84`) |
+| Radarr / Sonarr / Prowlarr | LXC 220 `arr-suite` (`.85`) |
+| Jackett | LXC 222 (`.87`) |
+| FlareSolverr | LXC 223 (`.88`) |
 
-| Service | Port | Purpose |
-|---------|------|---------|
-| qBittorrent | `8080` | Torrent client (NSSM service under `alex`) |
-| Radarr | `7878` | Movie management |
-| Sonarr | `8989` | TV management |
-| Prowlarr | `9696` | Indexer manager |
-| Lidarr | `8686` | Music management |
-| FlareSolverr | `8191` | Cloudflare solver for indexers |
-| Plex | `32400` | Media server front-end (library itself is on `tank-media`) |
-
-## Integration
-
-- On successful download/import, Radarr/Sonarr fire webhooks to the **media promotion listener** on Bolex, which moves files from staging into the final Plex library structure on `tank-media`.
-- The promotion is **event-driven**, not cron-based.
+See [`11-media-pipeline.md`](11-media-pipeline.md) for the current pipeline. The VM now serves **Windows-side tooling** (an MCP server and assorted Windows-only utilities) while keeping its 200 GB system zvol on `tank-fast`.
 
 ## Management
 
@@ -28,13 +20,9 @@ The Windows Server 2025 VM (`192.168.2.25`) is dedicated to media acquisition. I
 $pw = ConvertTo-SecureString $env:WINRM_PASSWORD -AsPlainText -Force
 $cred = New-Object System.Management.Automation.PSCredential("alex", $pw)
 Enter-PSSession -ComputerName 192.168.2.25 -Credential $cred
-
-# qBittorrent WebUI
-http://192.168.2.25:8080  (login: alex / see Vaultwarden)
 ```
 
 ## Related
 
-- [Benthem Wiki — RR Suite](https://wiki.benthem.es/concepts/rr-suite)
-- [Benthem Wiki — Plex integration](https://wiki.benthem.es/entities/plex-integration)
-- [Benthem Wiki — Media promotion listener / pipeline](https://wiki.benthem.es/projects/plex-media-requests-pipeline)
+- [Benthem Wiki — Media Pipeline](https://wiki.benthem.es/projects/plex-media-requests-pipeline)
+- [Benthem Wiki — Plex Integration](https://wiki.benthem.es/entities/plex-integration)

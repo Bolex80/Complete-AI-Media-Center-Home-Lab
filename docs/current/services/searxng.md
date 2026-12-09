@@ -6,14 +6,14 @@ Self-hosted metasearch engine.
 
 | Host | IP | Public domain |
 |------|-----|---------------|
-| LXC 203 (Bolex) | `192.168.2.53` | `search.benthem.es` via Pangolin |
+| LXC 213 (Bolex) | `192.168.2.53` | `search.benthem.es` via Pangolin |
 | PiNet1 | `192.168.2.200` | backup |
 | PiNet2 | `192.168.2.205` | backup |
 
 ## Restart
 
 ```bash
-pct stop 203 && pct start 203
+pct stop 213 && pct start 213   # from the Bolex host
 ```
 
 ## Hermes integration
