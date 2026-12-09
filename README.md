@@ -96,10 +96,15 @@ This is a personal homelab. Feel free to fork and adapt for your own setup, but 
 
 ## Network Diagrams
 
-High level architecture:
-![BOLEX-NET](https://github.com/Bolex80/Complete-AI-Media-Center-Home-Lab/blob/main/images/Bolex-NET.png)
+**Current network map — live-verified 09/12/2026:**
+![BentomoNET 2026-12](https://github.com/Bolex80/Complete-AI-Media-Center-Home-Lab/blob/main/images/BentomoNET-2026-12.png)
 
-Detailed network infrastructure:
-![BOLEX-NETWORK](https://github.com/Bolex80/Complete-AI-Media-Center-Home-Lab/blob/main/images/BentomoNET-2025.png)
+> Generated from a hand-coded SVG ([`scripts/build-bentomonet-20261209-v3.py`](scripts/build-bentomonet-20261209-v3.py)) — every hostname, IP and pool name comes from script data, not AI image text.
 
-> The high-level diagram above reflects the **2026 Proxmox + ZFS + native agent** architecture. The legacy Windows/WSL/VMware-era diagram is preserved as [`Bolex-NET-legacy.png`](images/Bolex-NET-legacy.png).
+**Earlier eras (kept for history):**
+
+| File | Era |
+|------|-----|
+| [`Bolex-NET.png`](images/Bolex-NET.png) | Mid-era Proxmox build (still shows the Windows download VM, n8n and PBS; some labels AI-garbled) |
+| [`BentomoNET-2025.png`](images/BentomoNET-2025.png) | 2025 Windows 11 / Hyper-V / VMware / WSL2 era |
+| [`Bolex-NET-legacy.png`](images/Bolex-NET-legacy.png) | The original pre-Proxmox design |

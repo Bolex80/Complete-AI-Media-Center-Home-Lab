@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="980" viewBox="0 0 1680 980">
+<rect width="1680" height="980" fill="#f7f9fc"/>
+<defs><pattern id="gridp" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e4eaf3" stroke-width="1"/></pattern></defs>
+<rect width="1680" height="980" fill="url(#gridp)"/>
+<text x="28" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#222b40" text-anchor="start" font-weight="800" opacity="1.0">BENTOMO NETWORK</text>
+<text x="28" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">Benthem home lab · Proxmox VE + ZFS · live-verified 09/12/2026</text>
+<rect x="1016.6" y="28" width="155.0" height="27" rx="13.5" fill="#eaf2fd" stroke="#3b82f6" stroke-width="1.1"/>
+<text x="1094.1" y="45.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">2 Proxmox hosts</text>
+<rect x="1180.6" y="28" width="89.0" height="27" rx="13.5" fill="#e7f5ec" stroke="#199e64" stroke-width="1.1"/>
+<text x="1225.1" y="45.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">6 VMs</text>
+<rect x="1278.6" y="28" width="102.19999999999999" height="27" rx="13.5" fill="#f2effb" stroke="#8b5cf6" stroke-width="1.1"/>
+<text x="1329.6999999999998" y="45.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">40 LXCs</text>
+<rect x="1389.8" y="28" width="122.0" height="27" rx="13.5" fill="#fdf7e0" stroke="#d29a00" stroke-width="1.1"/>
+<text x="1450.8" y="45.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">2 Pi nodes</text>
+<rect x="1520.8" y="28" width="135.2" height="27" rx="13.5" fill="#fdeef2" stroke="#e05a4e" stroke-width="1.1"/>
+<text x="1588.3999999999999" y="45.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">ZFS pools ×5</text>
+<rect x="24" y="84" width="1632" height="84" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M62,138 a15 15 0 0 1 6 -28 a20 20 0 0 1 38 -8 a16 16 0 0 1 20 12 a13 13 0 0 1 -6 24 z" fill="#eaf2fd" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="96" y="156" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#5a6478" text-anchor="middle" font-weight="bold" opacity="1.0">INTERNET</text>
+<line x1="110" y1="126" x2="146" y2="126" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+<path d="M146,126 l-8,-5 l0,10 z" fill="#f59e0b"/>
+<rect x="150" y="98" width="470" height="58" rx="10" fill="#fff8e8" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="166" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">ORACLE — bolex-cloud</text>
+<text x="166" y="138" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">79.72.49.182 · Pangolin · Gerbil · Traefik · CrowdSec</text>
+<text x="166" y="152" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.6" fill="#f59e0b" text-anchor="start" font-weight="600" opacity="1.0">PiVPN WireGuard · tunnels ↓ via Newt</text>
+<line x1="628" y1="126" x2="646" y2="126" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+<path d="M646,126 l-8,-5 l0,10 z" fill="#f59e0b"/>
+<rect x="650" y="98" width="300" height="58" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="666" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">Pangolin TUNNEL (Cloudflare-fronted)</text>
+<text x="666" y="138" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">Newt client on Bolex .8  +  Newt on N355 .31</text>
+<text x="666" y="151" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#8b5cf6" text-anchor="start" font-weight="normal" opacity="1.0" font-style="italic">public: *.bentomo.es / *.bolex.es / *.benthem.es</text>
+<line x1="800" y1="156" x2="800" y2="174" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+<path d="M800,174 l-8,-5 l0,10 z" fill="#f59e0b"/>
+<rect x="990" y="106" width="250" height="21" rx="10.5" fill="#f2effb" stroke="#8b5cf6" stroke-width="1.1"/>
+<text x="1115.0" y="120.46" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">home WAN 85.55.68.44 (static)</text>
+<rect x="1252" y="106" width="240" height="21" rx="10.5" fill="#e7f5ec" stroke="#199e64" stroke-width="1.1"/>
+<text x="1372.0" y="120.46" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">home LAN 192.168.2.0/24</text>
+<text x="990" y="152" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">2.5 GbE switch (Mercusys MS108GS) between hosts and LAN</text>
+<rect x="24" y="178" width="1632" height="52" rx="12" fill="#e7f5ec" stroke="#199e64" stroke-width="1.2"/>
+<text x="40" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#199e64" text-anchor="start" font-weight="800" opacity="1.0">HOME EDGE</text>
+<rect x="42" y="210" width="252" height="20" rx="10.0" fill="#ffffff" stroke="#199e64" stroke-width="1.1"/>
+<text x="168.0" y="223.708" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">OPNsense — router/firewall · VM 100 on N355</text>
+<rect x="302" y="210" width="252" height="20" rx="10.0" fill="#ffffff" stroke="#3b82f6" stroke-width="1.1"/>
+<text x="428.0" y="223.708" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">NPMPlus (reverse proxy) · .100</text>
+<rect x="562" y="210" width="252" height="20" rx="10.0" fill="#ffffff" stroke="#3b82f6" stroke-width="1.1"/>
+<text x="688.0" y="223.708" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">Authelia (SSO/2FA) · .20</text>
+<rect x="822" y="210" width="252" height="20" rx="10.0" fill="#ffffff" stroke="#e05a4e" stroke-width="1.1"/>
+<text x="948.0" y="223.708" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">VRRP VIP .3 — HTTP · keepalived</text>
+<rect x="1082" y="210" width="252" height="20" rx="10.0" fill="#ffffff" stroke="#e05a4e" stroke-width="1.1"/>
+<text x="1208.0" y="223.708" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">VRRP VIP .4 — DNS · keepalived</text>
+<rect x="1342" y="210" width="252" height="20" rx="10.0" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.1"/>
+<text x="1468.0" y="223.708" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">Nebula-sync (Pi-hole sync) · .43</text>
+<rect x="24" y="246" width="1108" height="400" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="24" y="246" width="1108" height="40" rx="14" fill="#e7f5ec" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="42" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">BOLEX — Proxmox main host · 192.168.2.5</text>
+<text x="340" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.6" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">Ryzen 9 5900X · 128 GB DDR4-3200 (4×32 Crucial Pro) · RTX 4060 Ti 16 GB (→ GPU VM)</text>
+<text x="1100" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#199e64" text-anchor="end" font-weight="600" opacity="1.0">rack: 10" Tecmojo 9U (ordered 30/11)</text>
+<rect x="40" y="300" width="188" height="34" rx="8" fill="#f8fafd" stroke="#3b82f6" stroke-width="1.2"/>
+<text x="48" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#3b82f6" text-anchor="start" font-weight="bold" opacity="1.0">rpool — 1 TB NVMe</text>
+<text x="48" y="329" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">Proxmox host OS</text>
+<rect x="237" y="300" width="204" height="34" rx="8" fill="#f8fafd" stroke="#0e9c96" stroke-width="1.2"/>
+<text x="245" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#0e9c96" text-anchor="start" font-weight="bold" opacity="1.0">tank-fast — 2 TB NVMe</text>
+<text x="245" y="329" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">all VM/LXC zvols</text>
+<rect x="450" y="300" width="206" height="34" rx="8" fill="#f8fafd" stroke="#8b5cf6" stroke-width="1.2"/>
+<text x="458" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#8b5cf6" text-anchor="start" font-weight="bold" opacity="1.0">tank-immich — 1 TB FireCuda</text>
+<text x="458" y="329" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">Immich library</text>
+<rect x="665" y="300" width="226" height="34" rx="8" fill="#f8fafd" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="673" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#f59e0b" text-anchor="start" font-weight="bold" opacity="1.0">tank-media — 3×12 TB RAIDZ1</text>
+<text x="673" y="329" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">movies · music · photos</text>
+<rect x="900" y="300" width="232" height="34" rx="8" fill="#f8fafd" stroke="#e05a4e" stroke-width="1.2"/>
+<text x="908" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#e05a4e" text-anchor="start" font-weight="bold" opacity="1.0">tank-backup — 3×3 TB RAIDZ1</text>
+<text x="908" y="329" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">backups (vzdump/restic)</text>
+<rect x="40" y="346" width="243.0" height="120" rx="10" fill="#fbfcfe" stroke="#e05a4e" stroke-width="1.2"/>
+<text x="52" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">GPU VM — Plex &amp; AI</text>
+<text x="271.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#e05a4e" text-anchor="end" font-weight="600" opacity="1.0">VM 100 · .30</text>
+<text x="52" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Plex · Ollama · OpenWebUI · LiteLLM</text>
+<text x="52" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Qdrant · Immich (ML) · Tika · TTS</text>
+<text x="52" y="408" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">15 containers · RTX 4060 Ti PT</text>
+<text x="52" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">VRAM: Plex+Ollama ≈ 8.6 / 16 GB</text>
+<rect x="52" y="434" width="218" height="20" rx="10.0" fill="#fff" stroke="#e05a4e" stroke-width="1.1"/>
+<text x="161.0" y="447.42" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">priority: Ollama · Plex · Immich</text>
+<rect x="293.0" y="346" width="243.0" height="120" rx="10" fill="#fbfcfe" stroke="#8b5cf6" stroke-width="1.2"/>
+<text x="305.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">ai-agents — the brain</text>
+<text x="524.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#8b5cf6" text-anchor="end" font-weight="600" opacity="1.0">VM 105 · .60</text>
+<text x="305.0" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Skynet (Alex) · Ulises (Olga)</text>
+<text x="305.0" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Superman (Junell) · Jarvis (R.)</text>
+<text x="305.0" y="408" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Erin legal subagent · Ignacio</text>
+<text x="305.0" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Hermes · Honcho · Wiki · Nesquena</text>
+<rect x="305.0" y="434" width="232" height="20" rx="10.0" fill="#fff" stroke="#8b5cf6" stroke-width="1.1"/>
+<text x="421.0" y="447.42" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">15 native systemd services</text>
+<rect x="546.0" y="346" width="243.0" height="120" rx="10" fill="#fbfcfe" stroke="#0e9c96" stroke-width="1.2"/>
+<text x="558.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">Nextcloud AIO</text>
+<text x="777.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#0e9c96" text-anchor="end" font-weight="600" opacity="1.0">VM 101 · .70</text>
+<text x="558.0" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">nube.bentomo.es</text>
+<text x="558.0" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">EuroOffice editing</text>
+<text x="558.0" y="408" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">planned M365 replacement</text>
+<text x="558.0" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">8 GB</text>
+<rect x="799.0" y="346" width="243.0" height="120" rx="10" fill="#fbfcfe" stroke="#3b82f6" stroke-width="1.2"/>
+<text x="811.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">Windows Server</text>
+<text x="1030.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#3b82f6" text-anchor="end" font-weight="600" opacity="1.0">VM 102 · .25</text>
+<text x="811.0" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">MCP automation host only</text>
+<text x="811.0" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">downloads moved to LXCs ↓</text>
+<text x="811.0" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">16 GB</text>
+<text x="40" y="484" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#5a6478" text-anchor="start" font-weight="800" opacity="1.0">23 LXCs — 192.168.2.x</text>
+<rect x="40.0" y="494" width="329.3333333333333" height="118" rx="8" fill="#f8fafd" stroke="#e05a4e" stroke-width="1.2"/>
+<text x="50.0" y="511" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#e05a4e" text-anchor="start" font-weight="800" opacity="1.0">MEDIA PIPELINE</text>
+<text x="50.0" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Gluetun + qBittorrent .84 (VPN)</text>
+<text x="50.0" y="541" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Radarr/Sonarr/Prowlarr .85</text>
+<text x="50.0" y="554" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Jackett .87 · FlareSolverr .88</text>
+<text x="50.0" y="567" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">→ promote → Plex (host :8765)</text>
+<text x="50.0" y="580" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Seerr .41 · Wizarr .42 · Tautulli .80</text>
+<rect x="377.3333333333333" y="494" width="329.3333333333333" height="118" rx="8" fill="#f8fafd" stroke="#3b82f6" stroke-width="1.2"/>
+<text x="387.3333333333333" y="511" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#3b82f6" text-anchor="start" font-weight="800" opacity="1.0">PUBLIC / WEB</text>
+<text x="387.3333333333333" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">bolex.es .83 · presentations .92</text>
+<text x="387.3333333333333" y="541" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">BolexTV tuner .93 · tasks .95</text>
+<text x="387.3333333333333" y="554" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">atlas .97 · cuentos .96</text>
+<text x="387.3333333333333" y="567" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">crafty-mc .62 (Minecraft + map)</text>
+<text x="387.3333333333333" y="580" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">crawl4ai .90 · kometa .91</text>
+<rect x="714.6666666666666" y="494" width="329.3333333333333" height="118" rx="8" fill="#f8fafd" stroke="#0e9c96" stroke-width="1.2"/>
+<text x="724.6666666666666" y="511" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#0e9c96" text-anchor="start" font-weight="800" opacity="1.0">UTILITIES</text>
+<text x="724.6666666666666" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">searxng .53 · metube .52</text>
+<text x="724.6666666666666" y="541" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">dawarich .81 · convertx .82</text>
+<text x="724.6666666666666" y="554" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">onedrive-sync .54 · openwa .94</text>
+<text x="724.6666666666666" y="567" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">newt .8 (Pangolin tunnel)</text>
+<rect x="1148" y="246" width="484" height="400" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="1148" y="246" width="484" height="40" rx="14" fill="#fdf7e0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="1166" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">N355 — Proxmox edge host · .10</text>
+<text x="1166" y="301" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.3" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">Intel i3-N355 · 32 GB · 2×1 TB M.2 NVMe</text>
+<rect x="1464" y="258" width="156" height="18" rx="9.0" fill="#fff" stroke="#d29a00" stroke-width="1.1"/>
+<text x="1542.0" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.3" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">rpool + VM-Apps</text>
+<rect x="1162" y="316" width="456" height="62" rx="9" fill="#fbfcfe" stroke="#199e64" stroke-width="1.2"/>
+<text x="1174" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">OPNsense — router/firewall</text>
+<text x="1174" y="349" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">VM 100 · gateway · WAN bridge</text>
+<text x="1174" y="364" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">home edge: Pangolin + LAN firewall</text>
+<rect x="1162" y="386" width="456" height="44" rx="9" fill="#fbfcfe" stroke="#d29a00" stroke-width="1.2"/>
+<text x="1174" y="404" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">Home Assistant — VM 102</text>
+<text x="1174" y="418" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.7" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">smart home hub + automations</text>
+<text x="1162" y="450" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#5a6478" text-anchor="start" font-weight="800" opacity="1.0">17 LXCs</text>
+<circle cx="1168.0" cy="469.0" r="3.2" fill="#199e64"/>
+<text x="1178.0" y="472.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Pi-hole v6</text>
+<text x="1374.0" y="472.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.7</text>
+<circle cx="1168.0" cy="488.5" r="3.2" fill="#8b5cf6"/>
+<text x="1178.0" y="491.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Vaultwarden ⭐</text>
+<text x="1374.0" y="491.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.50</text>
+<circle cx="1168.0" cy="508.0" r="3.2" fill="#3b82f6"/>
+<text x="1178.0" y="511.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">NPMPlus</text>
+<text x="1374.0" y="511.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.100</text>
+<circle cx="1168.0" cy="527.5" r="3.2" fill="#3b82f6"/>
+<text x="1178.0" y="530.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Authelia</text>
+<text x="1374.0" y="530.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.20</text>
+<circle cx="1168.0" cy="547.0" r="3.2" fill="#0e9c96"/>
+<text x="1178.0" y="550.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Guacamole</text>
+<text x="1374.0" y="550.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.11</text>
+<circle cx="1168.0" cy="566.5" r="3.2" fill="#3b82f6"/>
+<text x="1178.0" y="569.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Homer</text>
+<text x="1374.0" y="569.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.40</text>
+<circle cx="1168.0" cy="586.0" r="3.2" fill="#f59e0b"/>
+<text x="1178.0" y="589.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Uptime-Kuma</text>
+<text x="1374.0" y="589.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.44</text>
+<circle cx="1168.0" cy="605.5" r="3.2" fill="#f59e0b"/>
+<text x="1178.0" y="608.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Beszel</text>
+<text x="1374.0" y="608.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.45</text>
+<circle cx="1168.0" cy="625.0" r="3.2" fill="#0e9c96"/>
+<text x="1178.0" y="628.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">it-tools</text>
+<text x="1374.0" y="628.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.46</text>
+<circle cx="1390.0" cy="469.0" r="3.2" fill="#0e9c96"/>
+<text x="1400.0" y="472.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">speedtest</text>
+<text x="1596.0" y="472.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.47</text>
+<circle cx="1390.0" cy="488.5" r="3.2" fill="#0e9c96"/>
+<text x="1400.0" y="491.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">theme-park</text>
+<text x="1596.0" y="491.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.48</text>
+<circle cx="1390.0" cy="508.0" r="3.2" fill="#8b5cf6"/>
+<text x="1400.0" y="511.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">nebula-sync</text>
+<text x="1596.0" y="511.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.43</text>
+<circle cx="1390.0" cy="527.5" r="3.2" fill="#3b82f6"/>
+<text x="1400.0" y="530.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">dockhand</text>
+<text x="1596.0" y="530.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.49</text>
+<circle cx="1390.0" cy="547.0" r="3.2" fill="#3b82f6"/>
+<text x="1400.0" y="550.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">cloudflare-ddns</text>
+<text x="1596.0" y="550.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.131</text>
+<circle cx="1390.0" cy="566.5" r="3.2" fill="#e05a4e"/>
+<text x="1400.0" y="569.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">pve-ups (NUT)</text>
+<text x="1596.0" y="569.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.107</text>
+<circle cx="1390.0" cy="586.0" r="3.2" fill="#0e9c96"/>
+<text x="1400.0" y="589.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">printscan</text>
+<text x="1596.0" y="589.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.229</text>
+<circle cx="1390.0" cy="605.5" r="3.2" fill="#8b5cf6"/>
+<text x="1400.0" y="608.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.9" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">newt (Pangolin)</text>
+<text x="1596.0" y="608.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.6" fill="#5a6478" text-anchor="end" font-weight="600" opacity="1.0">.31</text>
+<text x="1162" y="651.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#8b5cf6" text-anchor="start" font-weight="normal" opacity="1.0" font-style="italic">Vaultwarden main · pass.bentomo.es (daily 07:00 sync)</text>
+<rect x="24" y="668" width="430" height="216" rx="14" fill="#e7f5ec" stroke="#199e64" stroke-width="1.2"/>
+<text x="42" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#199e64" text-anchor="start" font-weight="800" opacity="1.0">RASPBERRY PI FLEET — DNS &amp; backup safety</text>
+<rect x="40" y="706" width="180" height="118" rx="9" fill="#ffffff" stroke="#199e64" stroke-width="1.2"/>
+<rect x="50" y="718" width="22" height="16" rx="3" fill="#199e64" opacity="0.35"/>
+<rect x="51" y="720" width="3" height="12" fill="#199e64"/>
+<rect x="56" y="720" width="3" height="12" fill="#199e64"/>
+<rect x="61" y="720" width="3" height="12" fill="#199e64"/>
+<rect x="66" y="720" width="3" height="12" fill="#199e64"/>
+<text x="82" y="730" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">PiNet1 · .200</text>
+<text x="82" y="744" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">1.8 GB · primary</text>
+<text x="50" y="760" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.4" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Pi-hole v6 · primary DNS</text>
+<text x="50" y="772.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.4" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">PiVPN · Vaultwarden copy</text>
+<text x="50" y="785.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.4" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">SearXNG copy · Restic</text>
+<text x="50" y="797.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.4" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">netconsole kernel log → .60</text>
+<rect x="238" y="706" width="180" height="118" rx="9" fill="#ffffff" stroke="#199e64" stroke-width="1.2"/>
+<rect x="248" y="718" width="22" height="16" rx="3" fill="#199e64" opacity="0.35"/>
+<rect x="249" y="720" width="3" height="12" fill="#199e64"/>
+<rect x="254" y="720" width="3" height="12" fill="#199e64"/>
+<rect x="259" y="720" width="3" height="12" fill="#199e64"/>
+<rect x="264" y="720" width="3" height="12" fill="#199e64"/>
+<text x="280" y="730" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#222b40" text-anchor="start" font-weight="bold" opacity="1.0">PiNet2 · .205</text>
+<text x="280" y="744" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">1.8 GB · backup</text>
+<text x="248" y="760" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.4" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Pi-hole v6 standby</text>
+<text x="248" y="772.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.4" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Vaultwarden + SearXNG</text>
+<text x="248" y="785.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.4" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Restic</text>
+<path d="M222,764 C 228,754 232,774 236,764" fill="none" stroke="#199e64" stroke-width="3.5" stroke-dasharray="5 4"/>
+<rect x="40" y="832" width="180" height="20" rx="10.0" fill="#ffffff" stroke="#199e64" stroke-width="1.1"/>
+<text x="130.0" y="845.528" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">nebula-sync keeps 3 nodes</text>
+<rect x="238" y="832" width="180" height="20" rx="10.0" fill="#ffffff" stroke="#199e64" stroke-width="1.1"/>
+<text x="328.0" y="845.528" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#222b40" text-anchor="middle" font-weight="600" opacity="1.0">Keepalived VIPs .3 / .4</text>
+<rect x="470" y="668" width="1162" height="216" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="488" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#5a6478" text-anchor="start" font-weight="800" opacity="1.0">ALSO IN THE BOX</text>
+<rect x="495.0" y="706" width="360" height="34" rx="8" fill="#fdf7e0" stroke="#d29a00" stroke-width="1.2"/>
+<text x="507.0" y="720.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#d29a00" text-anchor="start" font-weight="bold" opacity="1.0">WD Elements 12 TB (USB)</text>
+<text x="507.0" y="733.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">3rd copy — PAUSED (chkdsk)</text>
+<rect x="871.0" y="706" width="360" height="34" rx="8" fill="#e7f5ec" stroke="#199e64" stroke-width="1.2"/>
+<text x="883.0" y="720.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#199e64" text-anchor="start" font-weight="bold" opacity="1.0">Backups</text>
+<text x="883.0" y="733.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">vzdump nightly · 14-job plan</text>
+<rect x="1247.0" y="706" width="360" height="34" rx="8" fill="#fdeef2" stroke="#e05a4e" stroke-width="1.2"/>
+<text x="1259.0" y="720.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#e05a4e" text-anchor="start" font-weight="bold" opacity="1.0">UPS</text>
+<text x="1259.0" y="733.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">NUT · graceful shutdown</text>
+<rect x="495.0" y="748" width="360" height="34" rx="8" fill="#eaf2fd" stroke="#3b82f6" stroke-width="1.2"/>
+<text x="507.0" y="762.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#3b82f6" text-anchor="start" font-weight="bold" opacity="1.0">JetKVM</text>
+<text x="507.0" y="775.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">remote console</text>
+<rect x="871.0" y="748" width="360" height="34" rx="8" fill="#f2effb" stroke="#8b5cf6" stroke-width="1.2"/>
+<text x="883.0" y="762.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#8b5cf6" text-anchor="start" font-weight="bold" opacity="1.0">Samba shares</text>
+<text x="883.0" y="775.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">documents · media · immich</text>
+<rect x="1247.0" y="748" width="360" height="34" rx="8" fill="#f2effb" stroke="#8b5cf6" stroke-width="1.2"/>
+<text x="1259.0" y="762.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.3" fill="#8b5cf6" text-anchor="start" font-weight="bold" opacity="1.0">Immich backups</text>
+<text x="1259.0" y="775.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">03:00 timer → tank-backup</text>
+<text x="488" y="814" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#5a6478" text-anchor="start" font-weight="800" opacity="1.0">Key flows:</text>
+<circle cx="494" cy="820" r="3.5" fill="#e05a4e"/>
+<text x="504" y="824" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">Seerr → arr → qBitt (VPN) → promote → Plex</text>
+<circle cx="494" cy="835.5" r="3.5" fill="#0e9c96"/>
+<text x="504" y="839.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">phones/PCs ⇄ Immich · Nextcloud · Vaultwarden</text>
+<circle cx="494" cy="851.0" r="3.5" fill="#8b5cf6"/>
+<text x="504" y="855.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#222b40" text-anchor="start" font-weight="normal" opacity="1.0">agents (TG/WebUI) → Hermes on VM 105 .60</text>
+<line x1="24" y1="924" x2="1656" y2="924" stroke="#94a3b8" stroke-width="1"/>
+<rect x="28" y="938" width="30" height="5" rx="2.5" fill="#f59e0b"/>
+<text x="64" y="944" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">Internet / tunnel</text>
+<rect x="232" y="938" width="30" height="5" rx="2.5" fill="#3b82f6"/>
+<text x="268" y="944" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">LAN 2.5 GbE</text>
+<rect x="412" y="938" width="30" height="5" rx="2.5" fill="#8b5cf6"/>
+<text x="448" y="944" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">VPN</text>
+<rect x="560" y="938" width="30" height="5" rx="2.5" fill="#e05a4e"/>
+<text x="596" y="944" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">media flow</text>
+<rect x="736" y="938" width="30" height="5" rx="2.5" fill="#199e64"/>
+<text x="772" y="944" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#5a6478" text-anchor="start" font-weight="normal" opacity="1.0">Pi sync / failover</text>
+<text x="1652" y="944" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#5a6478" text-anchor="end" font-weight="normal" opacity="1.0">github.com/Bolex80/Complete-AI-Media-Center-Home-Lab · BentomoNET 2026-12 v3</text>
+</svg>
