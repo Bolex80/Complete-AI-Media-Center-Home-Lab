@@ -34,4 +34,4 @@
 | 2026-11-30 | vzdump retention overhauled (`tank-backup` 90 % → 60 %); Dawarich backup split into its own 08:00 job; LXC 231 (atlas) added to backups; 10-inch 9U rack tidy-up ordered |
 | 2026-12-06 | `tank-fast` re-provisioned on its 2 TB NVMe; every VM now boots from zvols on that pool (incl. re-provisioned VM 105) |
 | 2026-12-09 | **Full fleet documentation refresh** — hardware (128 GB), storage/pool layout, host + LXC inventories, agent roster, backup jobs, media pipeline and per-service runbooks corrected against live state |
-| 2026-12-09 | **BentomoNET diagram rebuilt for 2026** — hand-coded SVG rendered to [`images/BentomoNET-2026-12.png`](images/BentomoNET-2026-12.png) (both Proxmox hosts, 6 VMs, 40 LXCs, Pi fleet, Oracle edge path); 2025-era diagrams kept under "Earlier eras" |
+| 2026-12-09 | **BentomoNET technical map added** as a third diagram ([`images/BentomoNET-2026-12.png`](images/BentomoNET-2026-12.png), hand-coded SVG from live-verified data: both Proxmox hosts, 6 VMs, 40 LXCs, Pi fleet, Oracle edge path); the illustrated diagrams remain the primary ones |
