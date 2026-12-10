@@ -1,0 +1,17 @@
+A wide 16:9 flat 2D cartoon infographic of a home lab network, in the same friendly hand-drawn clip-art style as the reference image: glossy cartoon device icons, pastel rounded panels on a light grid-paper background, thick rounded coloured network cables, and a rounded outer frame with red, blue and orange trim.
+
+Layout, top to bottom:
+- Top centre: a smiling INTERNET cloud with a small globe.
+- Below it, an orange rounded panel with a cartoon cloud-server tower labelled "bolex-cloud VPS", subtitle "Pangolin · Gerbil tunnel", small tag "79.72.49.182". A rainbow-coloured cable bundle runs down from it.
+- Then a blue firewall-box icon labelled "OPNsense firewall" and a small switch icon labelled "2.5 GbE switch".
+- Upper right: a yellow rounded summary box titled "BENTOMO NETWORK" with short lines: "LAN 192.168.2.0/24", "DNS VIP .4", "HTTP VIP .3", "WireGuard 51820", "WAN 85.55.68.44".
+
+Left: a pastel green rounded panel titled "PI CLUSTER" with two cute Raspberry Pi boards labelled "PiNet1 .200" and "PiNet2 .205", each with small speech bubbles reading "Pi-hole v6", "PiVPN", "Vaultwarden replica"; green circular sync arrows between them, caption "Keepalived VIP .3 / .4".
+
+Centre: a pastel pink rounded panel titled "PROXMOX BOLEX .5" containing a cartoon server tower wearing a tiny crown, labelled "128 GB RAM · RTX 4060 Ti"; four cartoon drive cylinders labelled "tank-media 3x12 TB", "tank-backup 3x3 TB", "tank-fast 2 TB NVMe", "tank-immich 1 TB NVMe"; and four small virtual-machine cards: "GPU VM .30 Plex Ollama Immich", "ai-agents VM .60 Hermes Honcho Wiki", "Nextcloud VM .70", "Windows VM .25".
+
+Right: a pastel blue rounded panel titled "N355 .10" with a small server icon and cards "Home Assistant", "Vaultwarden .50", "Pi-hole .7", "Homer .40"; next to it a friendly small robot mascot holding a lightning bolt, labelled "Skynet agents".
+
+Bottom: a pastel orange media strip with cartoon icons joined left-to-right by red cables: "Seerr .41" then "qBittorrent VPN .84" then "Radarr Sonarr .85" then "Plex .30", with a small popcorn icon.
+
+All labels use only the exact words and numbers written between the quotes above, in a clean horizontal sans-serif font, crisp and fully readable. No other text, no gibberish characters, no watermark. Colours: light green, pink, light blue and yellow panels; friendly, playful, tidy, high detail, 2K resolution.

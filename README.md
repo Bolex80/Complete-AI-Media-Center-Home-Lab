@@ -99,10 +99,10 @@ This is a personal homelab. Feel free to fork and adapt for your own setup, but 
 High level architecture:
 ![BOLEX-NET](https://github.com/Bolex80/Complete-AI-Media-Center-Home-Lab/blob/main/images/Bolex-NET.png)
 
-Detailed network infrastructure:
-![BOLEX-NETWORK](https://github.com/Bolex80/Complete-AI-Media-Center-Home-Lab/blob/main/images/BentomoNET-2025.png)
+Detailed network infrastructure — current architecture (December 2026):
+![BOLEX-NETWORK](https://github.com/Bolex80/Complete-AI-Media-Center-Home-Lab/blob/main/images/BentomoNET-2026-12-illustrated.jpg)
 
 Current technical map (2026-12 — generated from live-verified host data):
 ![BentomoNET 2026-12](https://github.com/Bolex80/Complete-AI-Media-Center-Home-Lab/blob/main/images/BentomoNET-2026-12.png)
 
-> The legacy Windows/WSL/VMware-era diagram is preserved as [`Bolex-NET-legacy.png`](images/Bolex-NET-legacy.png).
+> Superseded diagrams are kept out of the way but not lost: the 2025 cartoon replaced by the one above is archived at [`.old/images/BentomoNET-2025.png`](.old/images/BentomoNET-2025.png), and the legacy Windows/WSL/VMware-era diagram is preserved as [`Bolex-NET-legacy.png`](images/Bolex-NET-legacy.png).
